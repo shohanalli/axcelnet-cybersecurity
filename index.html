@@ -1,0 +1,1592 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>AxcelNet | Identity & Cybersecurity Experts</title>
+<!-- Stylesheets -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        screens: {
+          'sm': '576px',
+          'md': '768px',
+          'lg': '992px',
+          'xl': '1200px',
+          '2xl': '1400px',
+        },
+      }
+    }
+  }
+</script>
+<style type="text/css">
+  /* Odometer fix */
+  .odometer-digit { display: inline-block !important; }
+  .odometer-formatting-mark { display: inline-block !important; }
+  
+  /* Premium Global Typography */
+  body { 
+    overflow-x: hidden; 
+    width: 100%; 
+    position: relative; 
+    font-family: 'Raleway', sans-serif !important; /* Elegant body font */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #444;
+  }
+  
+  /* Premium Heading Typography */
+  h1, h2, h3, h4, h5, h6, .sec-title_heading, .slider-one_heading {
+    font-family: 'Outfit', sans-serif !important; /* High-end heading font */
+    letter-spacing: -0.03em !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    color: #111;
+  }
+  
+  /* Hero Section Polish */
+  .slider-one_heading {
+    font-size: clamp(2.5rem, 8vw, 5rem) !important;
+    letter-spacing: -0.05em !important;
+    line-height: 1.05 !important;
+    margin-bottom: 30px !important;
+  }
+  
+  .slider-one_title {
+    text-transform: uppercase !important;
+    letter-spacing: 0.25em !important;
+    font-weight: 600 !important;
+    font-size: 13px !important;
+    color: var(--main-color) !important;
+    margin-bottom: 20px !important;
+    display: block;
+  }
+  
+  .slider-one_text {
+    font-size: 1.35rem !important;
+    font-weight: 300 !important;
+    line-height: 1.6 !important;
+    color: rgba(255, 255, 255, 0.95) !important;
+    max-width: 800px;
+  }
+  
+  /* Maintain Button Design as requested */
+  .theme-btn, .theme-btn span, .btn-wrap, .text-one, .text-two {
+    font-family: 'Manrope', sans-serif !important;
+  }
+  
+  /* Section Title Polish */
+  .sec-title_title {
+    font-family: 'Outfit', sans-serif !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.15em !important;
+    color: var(--main-color) !important;
+    font-size: 14px !important;
+  }
+  
+  .about-one_text {
+    font-size: 17px !important;
+    line-height: 1.8 !important;
+    margin-bottom: 20px !important;
+  }
+  
+  /* Replicate Bootstrap 5 Navbar behavior for Tailwind & Theme Compatibility */
+  .navbar-collapse { flex-basis: 100%; flex-grow: 1; align-items: center; }
+  .navbar-collapse.collapse { display: none; }
+  
+  @media (min-width: 768px) {
+    .navbar-expand-md { flex-flow: row nowrap !important; justify-content: flex-start !important; display: flex !important; }
+    .navbar-expand-md .navbar-collapse { display: flex !important; flex-basis: auto; }
+    .navbar-expand-md .navbar-toggler { display: none !important; }
+    .main-header .nav-outer { display: flex !important; align-items: center !important; }
+    .main-header .main-menu, 
+    .main-header .navbar-collapse, 
+    .main-header .navigation { display: block !important; visibility: visible !important; opacity: 1 !important; }
+    .main-header .navigation > li { display: inline-block !important; }
+  }
+  
+  /* Fix Mobile Menu items visibility */
+  .mobile-menu .navbar-collapse { display: block !important; }
+  .mobile-menu .collapse { display: block !important; }
+  
+  /* Horizontally align icons on mobile - Forced display flex */
+  @media (max-width: 991px) {
+    .main-header .outer-box { 
+      display: flex !important; 
+      flex-direction: row !important; 
+      align-items: center !important; 
+      gap: 15px !important; 
+      float: none !important;
+    }
+    .main-header .about-widget { display: block !important; margin: 0 !important; }
+    .main-header .mobile-nav-toggler { display: block !important; margin: 0 !important; }
+    .main-header .main-header_button { display: none !important; }
+  }
+  
+  /* Ensure column padding is consistent */
+  .px-3 { padding-left: 12px !important; padding-right: 12px !important; }
+</style>
+<link href="assets/css/style.css" rel="stylesheet">
+<link href="assets/css/meanmenu.min.css" rel="stylesheet">
+<link href="assets/css/responsive.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Color Switcher Mockup -->
+<link href="assets/css/color-switcher-design.css" rel="stylesheet">
+
+<link rel="shortcut icon" href="assets/images/favicon.png" type="image/x-icon">
+<link rel="icon" href="assets/images/favicon.png" type="image/x-icon">
+
+<!-- Responsive -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+
+<!--[if lt IE 9]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script><![endif]-->
+<!--[if lt IE 9]><script src="js/respond.js"></script><![endif]-->
+</head>
+
+<body>
+
+<div class="page-wrapper">
+	
+	<!-- Cursor -->
+	<div class="cursor"></div>
+	<div class="cursor-follower"></div>
+	<!-- Cursor End -->
+ 	
+	<!-- Preloader -->
+    <div class="preloader"></div>
+	<!-- End Preloader -->
+	
+	<!-- Main Header -->
+	<header class="main-header header-style-one">
+		
+		<!-- Header Top -->
+		<div class="header-top">
+			<div class="auto-container">
+				<div class="inner-container">
+					<div class="flex justify-between items-center flex-wrap">
+						<div class="left-box flex items-center flex-wrap">
+							<div class="info-list_outer">
+								<!-- Info List -->
+								<ul class="header-top_list flex flex-wrap">
+									<li><span class="icon fa-classic fa-solid fa-envelope fa-fw"></span><a href="mailto:info@AxcelNet.com">info@AxcelNet.com</a></li>
+									<li><span class="icon fa-classic fa-solid fa-location-dot fa-fw"></span>Atlanta, GA.</li>
+								</ul>
+							</div>
+						</div>
+						<div class="right-box flex items-center flex-wrap">
+							
+							<!-- Social Box -->
+							<div class="header-top_socials">
+								<div class="social-inner">
+									<a href="https://facebook.com/"><i class="fa-brands fa-facebook-f"></i></a>
+									<a href="https://instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+									<a href="https://twitter.com/"><i class="fa-brands fa-twitter"></i></a>
+								</div>
+							</div>
+
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<!-- Header Lower -->
+		<div class="header-lower">
+			<div class="auto-container">
+				<div class="inner-container">
+					<div class="flex justify-between items-center flex-wrap">
+						<!--
+						<div class="logo-box">
+							<div class="logo"><a href="index.html"><img src="assets/images/logo.svg" alt="" title="AxcelNet"></a></div>
+						</div>
+						<div class="tagline" style="margin-left: 15px; font-size: 14px; color: #555;">
+                    		where identity meets the cloud
+                    	</div>
+                    	-->
+                    	<div class="logo-box flex items-center">
+                        <div class="logo-tagline flex items-center">
+                          <div class="logo">
+                            <a href="index.html"><img src="assets/images/logo.svg" alt="" title="AxcelNet"></a>
+                          </div>
+                          <div class="tagline">where identity meets security</div>
+                        </div>
+                      </div>
+						<div class="nav-outer flex flex-wrap">
+							<!-- Main Menu -->
+							<nav class="main-menu navbar-expand-md">
+								<div class="navbar-header">
+									<!-- Toggle Button -->    	
+									<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+										<span class="icon-bar"></span>
+										<span class="icon-bar"></span>
+										<span class="icon-bar"></span>
+									</button>
+								</div>
+								
+								<div class="navbar-collapse collapse scroll-nav clearfix" id="navbarSupportedContent">
+									<ul class="navigation after:content-[''] after:table after:clear-both">
+										<li class="current"><a href="#home">Home</a></li>
+										<li><a href="#about">About us</a></li>
+										<li><a href="#services">Services</a></li>
+										<li><a href="#process">Our Process</a></li>
+										<li><a href="#faq">FAQ</a></li>
+										<li><a href="#contact">Contact</a></li>
+									</ul>
+								</div>
+							</nav>
+						</div>
+
+						<!-- Main Menu End-->
+						<div class="outer-box flex items-center flex-wrap">
+
+							
+
+							<!-- About Widget -->
+							<span class="about-widget">
+								<span class="hamburger">
+									<span class="top-bun"></span>
+									<span class="meat"></span>
+									<span class="bottom-bun"></span>
+								</span>
+							</span>
+							
+							<!-- Button Box -->
+							<div class="main-header_button">
+								<a href="#contact" class="theme-btn btn-style-one">
+									<span class="btn-wrap">
+										<span class="text-one">Get Started</span>
+										<span class="text-two">Get Started</span>
+									</span>
+								</a>
+							</div>
+							
+							<!-- Mobile Navigation Toggler -->
+							<div class="mobile-nav-toggler"><span class="icon fa-classic fa-solid fa-bars fa-fw"></span></div>
+
+						</div>
+						
+					</div>
+				</div>
+			</div>
+		</div>
+		<!--End Header Lower-->
+		
+		<!-- Mobile Menu  -->
+		<div class="mobile-menu">
+			<div class="menu-backdrop"></div>
+			<div class="close-btn"><span class="icon fa-xmark"></span></div>
+			
+			<nav class="menu-box">
+				<div class="nav-logo"><a href="index.html"><img src="assets/images/logo.svg" alt="" title=""></a></div>
+				<div class="menu-outer"><!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header--></div>
+			</nav>
+		</div>
+		<!-- End Mobile Menu -->
+	
+	</header>
+	<!-- End Main Header -->
+	
+	<!-- About Sidebar -->
+	<div class="about-sidebar">
+		<div class="gradient-layer"></div>
+		<!-- Close Button -->
+		<div class="close-sidebar-widget close-button">
+			<span class="fa-solid fa-xmark fa-fw"></span>
+		</div>
+		<div class="sidebar-inner">
+			<div class="upper-box">
+				<div class="image">
+					<img src="assets/images/resource/about-1.jpg" alt="" />
+				</div>
+				<div class="content-box">
+					<h3>About <span>AxcelNet</span></h3>
+					<div class="text">At AxcelNet, we specialize in Identity and Access Management (IAM) and Advanced Cybersecurity Solutions. AxcelNet is a certified women-owned small business. We hold the WOSB certification by SBA. As a certified minority-owned company, we help public and private sector organizations implement cutting-edge security strategies, streamline risk management, and enhance operational resilience. With a U.S.-based expert team and a strong business value focus, we bring clarity, compliance, and control to your IT ecosystem.
+					</div>
+					<ul class="about-sidebar_list">
+						<li>U.S.-based professionals</li>
+						<li>Commitment to security and compliance</li>
+						<li>Proven success across government and enterprise sectors</li>
+					</ul>
+				</div>
+			</div>
+			<!-- Social Box -->
+			<div class="social-box">
+				<a href="https://facebook.com/"><i class="fa-brands fa-facebook-f"></i></a>
+				<a href="https://twitter.com/"><i class="fa-brands fa-twitter"></i></a>
+				<a href="https://youtube.com/"><i class="fa-brands fa-youtube"></i></a>
+				<a href="https://instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+			</div>
+		</div>
+	</div>
+	<!-- End About Sidebar -->
+
+	<!-- Slider One -->
+	<section class="slider-one" id="home">
+		<div class="main-slider swiper-container">
+			<div class="swiper-wrapper">
+
+				<!-- Slide -->
+				<div class="swiper-slide">
+					<div class="slider-one_image-layer" style="background-image:url(assets/images/main-slider/1.jpg)"></div>
+					<div class="slider-one_pattern" style="background-image:url()"></div>
+					<div class="auto-container">
+						<!-- Content Column -->
+						<div class="slider-one_content">
+							<div class="slider-one_content-inner">
+								<div class="slider-one_title !text-white">Security Beyond Compliance for SMBs</div>
+								<h1 class="slider-one_heading">Reduce cybersecurity risk with <span>AxcelNet’s proven approach</span>: Assess &rarr; Remediate &rarr; Maintain</h1>
+								<div class="slider-one_text text-white mb-8 opacity-90 max-w-2xl" style="font-size: 18px;">
+									Cybersecurity solutions tailored for small and medium-sized businesses that demand more than just compliance.
+								</div>
+								<div class="slider-one_button flex items-center flex-wrap gap-4">
+									<a href="#contact" class="theme-btn btn-style-two">
+										<span class="btn-wrap">
+											<span class="text-one">Get a Complimentary Cyber Risk Assessment</span>
+											<span class="text-two">Get a Complimentary Cyber Risk Assessment</span>
+										</span>
+									</a>
+									<a href="#contact" class="theme-btn btn-style-one">
+										<span class="btn-wrap">
+											<span class="text-one">Schedule a Consultation</span>
+											<span class="text-two">Schedule a Consultation</span>
+										</span>
+									</a>
+								</div>
+								<div class="slider-one_arrow" style="background-image:url(assets/images/main-slider/vector-2.png)"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Slide -->
+				<div class="swiper-slide">
+					<div class="slider-one_image-layer" style="background-image:url(assets/images/main-slider/2.jpg)"></div>
+					<div class="slider-one_pattern" style="background-image:url()"></div>
+					<div class="auto-container">
+						<!-- Content Column -->
+						<div class="slider-one_content">
+							<div class="slider-one_content-inner">
+								<div class="slider-one_title !text-white">Demand More Than Just Compliance</div>
+								<h1 class="slider-one_heading">Cybersecurity Solutions <span>Tailored for SMBs</span></h1>
+								<div class="slider-one_text text-white mb-8 opacity-90 max-w-2xl" style="font-size: 18px;">
+									Reduce cybersecurity risk with AxcelNet’s proven approach: Assess &rarr; Remediate &rarr; Maintain.
+								</div>
+								<div class="slider-one_button flex items-center flex-wrap gap-4">
+									<a href="#contact" class="theme-btn btn-style-two">
+										<span class="btn-wrap">
+											<span class="text-one">Get a Complimentary Risk Assessment</span>
+											<span class="text-two">Get a Complimentary Risk Assessment</span>
+										</span>
+									</a>
+									<a href="#contact" class="theme-btn btn-style-one">
+										<span class="btn-wrap">
+											<span class="text-one">Schedule a Consultation</span>
+											<span class="text-two">Schedule a Consultation</span>
+										</span>
+									</a>
+								</div>
+								<div class="slider-one_arrow" style="background-image:url(assets/images/main-slider/vector-2.png)"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+			</div>
+			
+			<!-- If we need pagination -->
+			<div class="slider-one_pagination"></div>
+			
+		</div>
+		<!-- Slider One Socials -->
+		<div class="slider-one_socials">
+			<a href="#">facebook</a>
+			<a href="#">instagram</a>
+			<a href="#">twitter</a>
+		</div>
+		
+				
+	</section>
+	<!-- End Main Slider Section -->
+
+
+	<!-- About One -->
+	<section class="about-one" id="about">
+		<div class="about-one_vector" data-parallax='{"y" : 120}' style="background-image:url(assets/images/background/pattern-3.png)"></div>
+		<div class="about-one_pattern-layer" style="background-image:url(assets/images/background/pattern-1.png)"></div>
+		<div class="about-one_pattern-two" style="background-image:url(assets/images/background/pattern-2.png)"></div>
+		<div class="auto-container">
+			<div class="inner-container">
+				<div class="flex flex-wrap -mx-3 after:content-[''] after:table after:clear-both">
+					<!-- Column -->
+					<div class="column lg:w-1/2 px-3 md:w-full px-3 w-full sm:w-full px-3">
+						<!-- Sec Title -->
+						<div class="sec-title title-anim">
+							<div class="sec-title_title">
+								About Us
+								<div class="sec-title_dots">
+									<span></span>
+									<span></span>
+									<span></span>
+								</div>
+							</div>
+							<h2 class="sec-title_heading">Powering Secure, Scalable Digital Infrastructures</h2>
+						</div>
+						<div class="about-one_text">AxcelNet is a minority-owned cybersecurity and compliance consulting firm dedicated to delivering high-impact solutions through deep industry expertise. With over 12 years of average experience per consultant, we bring a wealth of knowledge and a commitment to excellence in every engagement. 
+						</div>
+						<div class="about-one_text">At AxcelNet, we specialize in Identity and Access Management (IAM) and Advanced Cybersecurity Solutions. AxcelNet is a certified women-owned small business. We hold the WOSB certification by SBA. As a certified minority-owned company, we help public and private sector organizations implement cutting-edge security strategies, streamline risk management, and enhance operational resilience. With a U.S.-based expert team and a strong business value focus, we bring clarity, compliance, and control to your IT ecosystem.
+						</div>
+					</div>
+					<!-- Column -->
+					<div class="column lg:w-1/2 px-3 md:w-full px-3 w-full sm:w-full px-3">
+						<div class="about-one_image-outer">
+							<div class="about-one_image">
+								<img src="assets/images/resource/about-2.jpg" alt="" />
+							</div>
+						</div>
+						<div class="flex items-center flex-wrap">
+							<div class="about-one_image-two">
+								<img src="assets/images/resource/about-3.png" alt="" />
+							</div>
+							<div class="about-one_carousel">
+								
+								<div class="single-item_carousel swiper-container">
+									<div class="swiper-wrapper">
+
+										<!-- Slide -->
+										<div class="swiper-slide">
+											<div class="review-block_one">
+												<div class="review-block_one-quote">
+													<img src="assets/images/icons/quote.svg" alt="" />
+												</div>
+												<div class="review-block_one-text">
+													AxcelNet transformed our security infrastructure with unmatched security and efficiency. Their team delivered exactly what we needed— on time and on budget.
+												</div>
+												<div class="review-block_one-info">
+													<i>4.5*</i>
+													<strong>IT Director <span>Federal Contractor</span></strong>
+												</div>
+											</div>
+										</div>
+										
+										<!-- Slide -->
+										<div class="swiper-slide">
+											<div class="review-block_one">
+												<div class="review-block_one-quote">
+													<img src="assets/images/icons/quote.svg" alt="" />
+												</div>
+												<div class="review-block_one-text">
+													Their expertise in compliance and advanced cybersecurity solutions gave us peace of mind. AxcelNet is a true partner in digital transformation.
+												</div>
+												<div class="review-block_one-info">
+													<i>4.5*</i>
+													<strong>CIO <span>Healthcare Organization</span></strong>
+												</div>
+											</div>
+										</div>
+										
+									</div>
+								</div>
+								
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- End About One -->
+	
+	
+	<!-- Counter Two -->
+	<section class="counter-two">
+		<div class="counter-two_vector" style=""></div>
+		<div class="counter-two_vector-two" style=""></div>
+		<div class="auto-container">
+			<div class="flex flex-wrap -mx-3 after:content-[''] after:table after:clear-both">
+
+				<!-- Counter Block One -->
+				<div class="counter-block_two xl:w-1/4 px-3 lg:w-1/2 px-3 md:w-1/2 px-3 w-full sm:w-1/2 px-3">
+					<div class="counter-block_two-inner wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1500ms">
+						<div class="counter-block_two-count"><span class="odometer" data-count="12"></span><sup>+</sup></div>
+						<div class="counter-block_two-text">Delivering IT Excellence</div>
+					</div>
+				</div>
+
+				<!-- Counter Block One -->
+				<div class="counter-block_two xl:w-1/4 px-3 lg:w-1/2 px-3 md:w-1/2 px-3 w-full sm:w-1/2 px-3">
+					<div class="counter-block_two-inner wow fadeInLeft" data-wow-delay="150ms" data-wow-duration="1500ms">
+						<div class="counter-block_two-count"><span class="odometer" data-count="99"></span><sup>%</sup></div>
+						<div class="counter-block_two-text">Uptime Across Client Systems</div>
+					</div>
+				</div>
+
+				<!-- Counter Block One -->
+				<div class="counter-block_two xl:w-1/4 px-3 lg:w-1/2 px-3 md:w-1/2 px-3 w-full sm:w-1/2 px-3">
+					<div class="counter-block_two-inner wow fadeInLeft" data-wow-delay="300ms" data-wow-duration="1500ms">
+						<div class="counter-block_two-count"><span class="odometer" data-count="10"></span><sup>+</sup></div>
+						<div class="counter-block_two-text">Successfully Deployed Nationwide</div>
+					</div>
+				</div>
+
+				<!-- Counter Block One -->
+				<div class="counter-block_two xl:w-1/4 px-3 lg:w-1/2 px-3 md:w-1/2 px-3 w-full sm:w-1/2 px-3">
+					<div class="counter-block_two-inner wow fadeInLeft" data-wow-delay="450ms" data-wow-duration="1500ms">
+						<div class="counter-block_two-count"><span class="odometer" data-count="24"></span><sup>/7</sup></div>
+						<div class="counter-block_two-text">Ensuring Mission Readiness</div>
+					</div>
+				</div>
+
+			</div>
+		</div>
+	</section>
+	<!-- End Counter Two -->
+	
+	
+	<!-- Inspire One -->
+	<section class="inspire-one">
+		<!-- Animation Mode -->
+		<div class="animation_mode">
+			<h1>Advanced IAM Solutions</h1>
+			<h1 class="light">Cyber Mastery</h1>
+			<h1>Proven ROI</h1>
+			<h1 class="light">Experienced Team</h1>
+		</div>
+	</section>
+	<!-- End Inspire One -->
+	<p>&nbsp;</p>
+	
+	
+	
+	<!-- Process One -->
+	<section class="process-one" id="process" style="padding-bottom: 100px;">
+		<div class="auto-container">
+			<!-- Sec Title -->
+			<div class="sec-title">
+				<div class="sec-title_title">
+					How We Work
+					<div class="sec-title_dots">
+						<span></span>
+						<span></span>
+						<span></span>
+					</div>
+				</div>
+				<h2 class="sec-title_heading">Our Proven <br>5-Step Process</h2>
+			</div>
+			<div class="flex flex-wrap justify-center -mx-3 after:content-[''] after:table after:clear-both">
+			
+				<!-- Step Block One -->
+				<div class="step-block_one lg:w-1/5 px-3 md:w-1/2 px-3 w-full sm:w-full px-3">
+					<div class="step-block_one-inner">
+						<div class="step-block_one-bg" style="background-image:url(assets/images/background/pattern-5.png)"></div>
+						<div class="step-block_one-number"><span>01</span>Step</div>
+						<h4 class="step-block_one-heading">Discovery Call</h4>
+						<div class="step-block_one-text">Understand your business, risks, and goals</div>
+					</div>
+				</div>
+				
+				<!-- Step Block Two -->
+				<div class="step-block_one lg:w-1/5 px-3 md:w-1/2 px-3 w-full sm:w-full px-3">
+					<div class="step-block_one-inner">
+						<div class="step-block_one-bg" style="background-image:url(assets/images/background/pattern-5.png)"></div>
+						<div class="step-block_one-number"><span>02</span>Step</div>
+						<h4 class="step-block_one-heading">Assessment</h4>
+						<div class="step-block_one-text">Identify vulnerabilities and compliance gaps</div>
+					</div>
+				</div>
+				
+				<!-- Step Block Three -->
+				<div class="step-block_one lg:w-1/5 px-3 md:w-1/2 px-3 w-full sm:w-full px-3">
+					<div class="step-block_one-inner">
+						<div class="step-block_one-bg" style="background-image:url(assets/images/background/pattern-5.png)"></div>
+						<div class="step-block_one-number"><span>03</span>Step</div>
+						<h4 class="step-block_one-heading">Remediation</h4>
+						<div class="step-block_one-text">Implement tailored security controls</div>
+					</div>
+				</div>
+				
+				<!-- Step Block Four -->
+				<div class="step-block_one lg:w-1/5 px-3 md:w-1/2 px-3 w-full sm:w-full px-3">
+					<div class="step-block_one-inner">
+						<div class="step-block_one-bg" style="background-image:url(assets/images/background/pattern-5.png)"></div>
+						<div class="step-block_one-number"><span>04</span>Step</div>
+						<h4 class="step-block_one-heading">Ongoing Monitoring</h4>
+						<div class="step-block_one-text">Maintain resilience and respond to threats</div>
+					</div>
+				</div>
+				
+				<!-- Step Block Five -->
+				<div class="step-block_one lg:w-1/5 px-3 md:w-1/2 px-3 w-full sm:w-full px-3">
+					<div class="step-block_one-inner">
+						<div class="step-block_one-bg" style="background-image:url(assets/images/background/pattern-5.png)"></div>
+						<div class="step-block_one-number"><span>05</span>Step</div>
+						<h4 class="step-block_one-heading">Quarterly Reviews</h4>
+						<div class="step-block_one-text">Ensure alignment with evolving risks and regulations</div>
+					</div>
+				</div>
+				
+			</div>
+			
+		</div>
+	</section>
+	<!-- End Process One -->
+
+	<!-- Premium CTA Section -->
+	<section class="cta-section relative overflow-hidden" style="padding: 100px 0; background-color: #111;">
+		<!-- Background Elements -->
+		<div class="absolute left-0 top-0 w-full h-full opacity-20" style="background: radial-gradient(circle at top right, var(--main-color), transparent 50%); pointer-events: none;"></div>
+		<div class="absolute right-0 bottom-0 opacity-10 transform translate-x-1/4 translate-y-1/4 pointer-events: none;">
+			<i class="fa-solid fa-lock" style="font-size: 400px; color: var(--main-color);"></i>
+		</div>
+		
+		<div class="auto-container relative z-10">
+			<div class="flex flex-wrap items-center justify-between -mx-3">
+				<!-- Text Column -->
+				<div class="w-full lg:w-2/3 px-3 mb-8 lg:mb-0">
+					<div class="sec-title mb-0">
+						<div class="sec-title_title" style="color: var(--main-color);">
+							Take the Next Step
+							<div class="sec-title_dots">
+								<span style="background-color: var(--main-color);"></span>
+								<span style="background-color: var(--main-color);"></span>
+								<span style="background-color: var(--main-color);"></span>
+							</div>
+						</div>
+						<h2 class="sec-title_heading text-white mb-5" style="font-size: clamp(32px, 5vw, 48px); line-height: 1.2; color: #ffffff !important;">Get Started with AxcelNet</h2>
+						<p class="text-gray-300" style="font-size: 18px; line-height: 1.8; font-family: 'Raleway', sans-serif; max-width: 800px;">
+							We specialize in Identity and Access Management (IAM) and Advanced Cybersecurity Solutions. As a certified minority-owned company, we help public and private sector organizations implement cutting-edge security strategies, streamline risk management, and enhance operational resilience.
+						</p>
+					</div>
+				</div>
+				
+				<!-- Button Column -->
+				<div class="w-full lg:w-1/3 px-3 flex lg:justify-end items-center">
+					<a href="#contact" class="theme-btn btn-style-one">
+						<span class="btn-wrap">
+							<span class="text-one">Get Started Today</span>
+							<span class="text-two">Get Started Today</span>
+						</span>
+					</a>	
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- End Premium CTA Section -->
+	
+	<!-- Program One -->
+	<section class="offer-one" id="services" style="padding-top: 100px;">
+		<div class="offer-one_color"></div>
+		<div class="offer-one_bg-color" data-parallax='{"y" : 120}'></div>
+		<div class="auto-container">
+			<div class="flex flex-wrap -mx-3 after:content-[''] after:table after:clear-both">
+				
+				<!-- Image Column -->
+				<div class="offer-one_image-column lg:w-1/2 px-3 md:w-full px-3 w-full sm:w-full px-3">
+					<div class="offer-one_image-outer">
+						<div class="offer-one_images_outer">
+							<!-- Image -->
+							<div class="offer-one_image active">
+								<img src="assets/images/resource/offer-1.jpg" alt="" />
+							</div>
+							<!-- Image -->
+							<div class="offer-one_image two">
+								<img src="assets/images/resource/offer-2.jpg" alt="" />
+							</div>
+						</div>
+						<!-- Award Box -->
+						<div class="step-award_box">
+							<div class="step-award_count"><span class="odometer" data-count="12"></span>+</div>
+							<span class="step-award_subtitle">Industry Experience</span>
+						</div>
+					</div>
+				</div>
+				
+				<!-- Content Column -->
+				<div class="offer-one_content-column lg:w-1/2 px-3 md:w-full px-3 w-full sm:w-full px-3">
+					<div class="offer-one_content-outer">
+						<!-- Sec Title -->
+						<div class="sec-title title-anim">
+							<div class="sec-title_title">
+								Our Framework: A.R.M.
+								<div class="sec-title_dots">
+									<span></span>
+									<span></span>
+									<span></span>
+								</div>
+							</div>
+							<h2 class="sec-title_heading">Services Page Layout</h2>
+							<div class="mt-4" style="font-size: 17px; line-height: 1.8; margin-bottom: 40px; color: #444;">
+								AxcelNet delivers cybersecurity services that go beyond compliance. Compliance is the floor. Security is the ceiling. We help you build the whole house. Our A.R.M. framework ensures your systems are secure, resilient, and continuously monitored.
+							</div>
+						</div>
+						<div class="offer-one_titles" id="arm">
+							<!-- Assess -->
+							<div class="offer-one_title active">
+								<div class="offer-one_icon-outer">
+									<span class="offer-one_number">1</span>
+									<div class="offer-one_icon" style="display: flex; align-items: center; justify-content: center;">
+										<i class="fa-solid fa-magnifying-glass" style="font-size: 32px; color: var(--main-color);"></i>
+									</div>
+								</div>
+								<h3 class="offer-one_heading"><a href="#assess">Assess</a></h3>
+								<p>We begin with a comprehensive assessment to uncover areas of exposure and compliance gaps through:</p>
+								<ul class="offer-one_tags" style="margin-top: 15px;">
+									<li><a href="#assess">Risk & Vulnerability Assessments</a></li>
+									<li><a href="#assess">Security Gap Analysis</a></li>
+									<li><a href="#assess">Penetration Testing</a></li>
+								</ul>
+							</div>
+							<!-- Remediate -->
+							<div class="offer-one_title">
+								<div class="offer-one_icon-outer">
+									<span class="offer-one_number">2</span>
+									<div class="offer-one_icon" style="display: flex; align-items: center; justify-content: center;">
+										<i class="fa-solid fa-lock" style="font-size: 32px; color: var(--main-color);"></i>
+									</div>
+								</div>
+								<h3 class="offer-one_heading"><a href="#remediate">Remediate</a></h3>
+								<p>We develop and implement a tailored remediation plan to address identified risks, vulnerabilities, and threats.</p>
+							</div>
+							
+							<!-- Maintain -->
+							<div class="offer-one_title">
+								<div class="offer-one_icon-outer">
+									<span class="offer-one_number">3</span>
+									<div class="offer-one_icon" style="display: flex; align-items: center; justify-content: center;">
+										<i class="fa-solid fa-satellite-dish" style="font-size: 32px; color: var(--main-color);"></i>
+									</div>
+								</div>
+								<h3 class="offer-one_heading"><a href="#maintain">Maintain</a></h3>
+								<p>We maintain your security posture through continuous monitoring, threat detection, and incident response.</p>
+							</div>
+							
+						</div>
+					</div>
+				</div>
+				
+			</div>
+		</div>
+	</section>
+	<!-- End Program One -->
+
+	<!-- Why AxcelNet Section -->
+	<section class="why-choose-us" style="padding: 100px 0; background-color: #f9f9f9;">
+		<div class="auto-container">
+			<!-- Sec Title -->
+			<div class="sec-title text-center title-anim">
+				<div class="sec-title_title">
+					The AxcelNet Advantage
+					<div class="sec-title_dots">
+						<span></span>
+						<span></span>
+						<span></span>
+					</div>
+				</div>
+				<h2 class="sec-title_heading">Why AxcelNet?</h2>
+			</div>
+			
+			<div class="flex flex-wrap -mx-3 mt-12">
+				<!-- Item 1 -->
+				<div class="lg:w-1/3 md:w-1/2 w-full px-3 mb-8">
+					<div class="bg-white p-8 rounded-xl shadow-sm h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-xl" style="border-top: 4px solid var(--main-color);">
+						<div class="icon mb-6 flex items-center justify-center w-16 h-16 rounded-full" style="background-color: #f0f5fa; border: 1px solid rgba(0,0,0,0.05);">
+							<i class="fa-solid fa-award" style="font-size: 26px; color: var(--main-color);"></i>
+						</div>
+						<h4 class="text-xl font-bold mb-3" style="font-family: 'Outfit', sans-serif; color: #111;">Certified WOSB</h4>
+						<p class="text-gray-600 leading-relaxed text-base">Certified Women-Owned Small Business by SBA (WOSB).</p>
+					</div>
+				</div>
+				
+				<!-- Item 2 -->
+				<div class="lg:w-1/3 md:w-1/2 w-full px-3 mb-8">
+					<div class="bg-white p-8 rounded-xl shadow-sm h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-xl" style="border-top: 4px solid var(--main-color);">
+						<div class="icon mb-6 flex items-center justify-center w-16 h-16 rounded-full" style="background-color: #f0f5fa; border: 1px solid rgba(0,0,0,0.05);">
+							<i class="fa-solid fa-briefcase" style="font-size: 26px; color: var(--main-color);"></i>
+						</div>
+						<h4 class="text-xl font-bold mb-3" style="font-family: 'Outfit', sans-serif; color: #111;">SMB Specialist</h4>
+						<p class="text-gray-600 leading-relaxed text-base">Services focused on the needs and budgets of small and medium-sized businesses.</p>
+					</div>
+				</div>
+				
+				<!-- Item 3 -->
+				<div class="lg:w-1/3 md:w-1/2 w-full px-3 mb-8">
+					<div class="bg-white p-8 rounded-xl shadow-sm h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-xl" style="border-top: 4px solid var(--main-color);">
+						<div class="icon mb-6 flex items-center justify-center w-16 h-16 rounded-full" style="background-color: #f0f5fa; border: 1px solid rgba(0,0,0,0.05);">
+							<i class="fa-solid fa-bolt" style="font-size: 26px; color: var(--main-color);"></i>
+						</div>
+						<h4 class="text-xl font-bold mb-3" style="font-family: 'Outfit', sans-serif; color: #111;">Agility</h4>
+						<p class="text-gray-600 leading-relaxed text-base">Agile and nimble operations enable us to pivot quickly and provide flexible service models aligned with your internal capabilities, risk profile, and governance structure.</p>
+					</div>
+				</div>
+				
+				<!-- Item 4 -->
+				<div class="lg:w-1/2 md:w-1/2 w-full px-3 mb-8">
+					<div class="bg-white p-8 rounded-xl shadow-sm h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-xl" style="border-top: 4px solid var(--main-color);">
+						<div class="icon mb-6 flex items-center justify-center w-16 h-16 rounded-full" style="background-color: #f0f5fa; border: 1px solid rgba(0,0,0,0.05);">
+							<i class="fa-solid fa-clock-rotate-left" style="font-size: 26px; color: var(--main-color);"></i>
+						</div>
+						<h4 class="text-xl font-bold mb-3" style="font-family: 'Outfit', sans-serif; color: #111;">Longevity</h4>
+						<p class="text-gray-600 leading-relaxed text-base">A leadership team with more than 25 years of experience in providing cybersecurity solutions.</p>
+					</div>
+				</div>
+				
+				<!-- Item 5 -->
+				<div class="lg:w-1/2 md:w-1/2 w-full px-3 mb-8">
+					<div class="bg-white p-8 rounded-xl shadow-sm h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-xl" style="border-top: 4px solid var(--main-color);">
+						<div class="icon mb-6 flex items-center justify-center w-16 h-16 rounded-full" style="background-color: #f0f5fa; border: 1px solid rgba(0,0,0,0.05);">
+							<i class="fa-solid fa-puzzle-piece" style="font-size: 26px; color: var(--main-color);"></i>
+						</div>
+						<h4 class="text-xl font-bold mb-3" style="font-family: 'Outfit', sans-serif; color: #111;">Seamless Integration</h4>
+						<p class="text-gray-600 leading-relaxed text-base">Seamless integration with existing infrastructure.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- End Why AxcelNet Section -->
+
+	<!-- Who We Serve Section -->
+	<section class="who-we-serve" style="padding: 100px 0; background-color: #ffffff; border-top: 1px solid rgba(0,0,0,0.05);">
+		<div class="auto-container">
+			<!-- Sec Title -->
+			<div class="sec-title text-center title-anim">
+				<div class="sec-title_title">
+					Industries We Support
+					<div class="sec-title_dots">
+						<span></span>
+						<span></span>
+						<span></span>
+					</div>
+				</div>
+				<h2 class="sec-title_heading">Who We Serve</h2>
+				<div class="mt-4 text-center mx-auto" style="max-width: 800px; font-size: 17px; line-height: 1.8; color: #444;">
+					We specialize in supporting SMBs in regulated industries, including:
+				</div>
+			</div>
+			
+			<div class="flex flex-wrap -mx-3 mt-12">
+				<!-- Industry 1 -->
+				<div class="lg:w-1/3 md:w-1/2 w-full px-3 mb-6">
+					<div class="industry-card bg-white border border-gray-100 p-8 rounded-xl text-center h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-xl group" style="box-shadow: 0 4px 15px rgba(0,0,0,0.03);">
+						<div class="icon mb-5 mx-auto flex items-center justify-center w-20 h-20 rounded-full transition-all duration-300 group-hover:scale-110" style="background-color: #f0f5fa;">
+							<i class="fa-solid fa-stethoscope" style="font-size: 32px; color: var(--main-color);"></i>
+						</div>
+						<h4 class="text-xl font-bold" style="font-family: 'Outfit', sans-serif; color: #111;">Medical Practices</h4>
+					</div>
+				</div>
+				
+				<!-- Industry 2 -->
+				<div class="lg:w-1/3 md:w-1/2 w-full px-3 mb-6">
+					<div class="industry-card bg-white border border-gray-100 p-8 rounded-xl text-center h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-xl group" style="box-shadow: 0 4px 15px rgba(0,0,0,0.03);">
+						<div class="icon mb-5 mx-auto flex items-center justify-center w-20 h-20 rounded-full transition-all duration-300 group-hover:scale-110" style="background-color: #f0f5fa;">
+							<i class="fa-solid fa-scale-balanced" style="font-size: 32px; color: var(--main-color);"></i>
+						</div>
+						<h4 class="text-xl font-bold" style="font-family: 'Outfit', sans-serif; color: #111;">Law Firms</h4>
+					</div>
+				</div>
+				
+				<!-- Industry 3 -->
+				<div class="lg:w-1/3 md:w-1/2 w-full px-3 mb-6">
+					<div class="industry-card bg-white border border-gray-100 p-8 rounded-xl text-center h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-xl group" style="box-shadow: 0 4px 15px rgba(0,0,0,0.03);">
+						<div class="icon mb-5 mx-auto flex items-center justify-center w-20 h-20 rounded-full transition-all duration-300 group-hover:scale-110" style="background-color: #f0f5fa;">
+							<i class="fa-solid fa-car" style="font-size: 32px; color: var(--main-color);"></i>
+						</div>
+						<h4 class="text-xl font-bold" style="font-family: 'Outfit', sans-serif; color: #111;">Automotive Dealerships</h4>
+					</div>
+				</div>
+				
+				<!-- Industry 4 -->
+				<div class="lg:w-1/3 md:w-1/2 w-full px-3 mb-6">
+					<div class="industry-card bg-white border border-gray-100 p-8 rounded-xl text-center h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-xl group" style="box-shadow: 0 4px 15px rgba(0,0,0,0.03);">
+						<div class="icon mb-5 mx-auto flex items-center justify-center w-20 h-20 rounded-full transition-all duration-300 group-hover:scale-110" style="background-color: #f0f5fa;">
+							<i class="fa-solid fa-building-columns" style="font-size: 32px; color: var(--main-color);"></i>
+						</div>
+						<h4 class="text-xl font-bold" style="font-family: 'Outfit', sans-serif; color: #111;">Financial Services Firms</h4>
+					</div>
+				</div>
+				
+				<!-- Industry 5 -->
+				<div class="lg:w-1/3 md:w-1/2 w-full px-3 mb-6">
+					<div class="industry-card bg-white border border-gray-100 p-8 rounded-xl text-center h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-xl group" style="box-shadow: 0 4px 15px rgba(0,0,0,0.03);">
+						<div class="icon mb-5 mx-auto flex items-center justify-center w-20 h-20 rounded-full transition-all duration-300 group-hover:scale-110" style="background-color: #f0f5fa;">
+							<i class="fa-solid fa-landmark" style="font-size: 32px; color: var(--main-color);"></i>
+						</div>
+						<h4 class="text-xl font-bold" style="font-family: 'Outfit', sans-serif; color: #111;">Government Contractors</h4>
+					</div>
+				</div>
+				
+				<!-- Industry 6 -->
+				<div class="lg:w-1/3 md:w-1/2 w-full px-3 mb-6">
+					<div class="industry-card bg-white border border-gray-100 p-8 rounded-xl text-center h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-xl group" style="box-shadow: 0 4px 15px rgba(0,0,0,0.03);">
+						<div class="icon mb-5 mx-auto flex items-center justify-center w-20 h-20 rounded-full transition-all duration-300 group-hover:scale-110" style="background-color: #f0f5fa;">
+							<i class="fa-solid fa-helmet-safety" style="font-size: 32px; color: var(--main-color);"></i>
+						</div>
+						<h4 class="text-xl font-bold" style="font-family: 'Outfit', sans-serif; color: #111;">Construction & Engineering</h4>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- End Who We Serve Section -->
+
+	<!-- Start Core-Competencies -->
+<section class="core-competencies" style="padding: 100px 0; background-color: #f8f9fa;">
+  <div class="auto-container">
+    <div class="sec-title text-center title-anim">
+      <div class="sec-title_title">
+        Our Expertise
+        <div class="sec-title_dots">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+      <h2 class="sec-title_heading">Core Competencies</h2>
+    </div>
+    <div class="flex flex-wrap -mx-3 mt-12 after:content-[''] after:table after:clear-both">
+      <!-- Competency 1 -->
+      <div class="competency-block lg:w-1/4 md:w-1/2 w-full px-3 mb-8">
+        <div class="inner-box bg-white p-8 rounded-xl shadow-sm h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-xl" style="border-top: 4px solid var(--main-color);">
+          <div class="icon mb-5">
+            <i class="fa-solid fa-id-card-clip" style="font-size: 32px; color: var(--main-color);"></i>
+          </div>
+          <h4 class="text-lg font-bold mb-3" style="font-family: 'Outfit', sans-serif; color: #111;">IDENTITY & ACCESS MANAGEMENT</h4>
+          <p class="text-gray-600 leading-relaxed text-sm">We implement robust IAM solutions balancing security with user convenience. From Zero Trust architectures to complete identity lifecycle management, we ensure only authorized users access critical data.</p>
+        </div>
+      </div>
+      
+      <!-- Competency 2 -->
+      <div class="competency-block lg:w-1/4 md:w-1/2 w-full px-3 mb-8">
+        <div class="inner-box bg-white p-8 rounded-xl shadow-sm h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-xl" style="border-top: 4px solid var(--main-color);">
+          <div class="icon mb-5">
+            <i class="fa-solid fa-network-wired" style="font-size: 32px; color: var(--main-color);"></i>
+          </div>
+          <h4 class="text-lg font-bold mb-3" style="font-family: 'Outfit', sans-serif; color: #111;">ROBUST NETWORK SECURITY</h4>
+          <p class="text-gray-600 leading-relaxed text-sm">We engineer and deploy scalable, secure network environments. Whether protecting critical infrastructure or managing complex deployments, we embed security at every layer to protect against vulnerabilities and threats.</p>
+        </div>
+      </div>
+      
+      <!-- Competency 3 -->
+      <div class="competency-block lg:w-1/4 md:w-1/2 w-full px-3 mb-8">
+        <div class="inner-box bg-white p-8 rounded-xl shadow-sm h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-xl" style="border-top: 4px solid var(--main-color);">
+          <div class="icon mb-5">
+            <i class="fa-solid fa-clipboard-check" style="font-size: 32px; color: var(--main-color);"></i>
+          </div>
+          <h4 class="text-lg font-bold mb-3" style="font-family: 'Outfit', sans-serif; color: #111;">RISK & COMPLIANCE</h4>
+          <p class="text-gray-600 leading-relaxed text-sm">We navigate complex regulatory landscapes so you don't have to. Our team conducts thorough gap analyses and helps you achieve and maintain compliance with critical frameworks such as HIPAA, PCI-DSS, CMMC, and NIST.</p>
+        </div>
+      </div>
+      
+      <!-- Competency 4 -->
+      <div class="competency-block lg:w-1/4 md:w-1/2 w-full px-3 mb-8">
+        <div class="inner-box bg-white p-8 rounded-xl shadow-sm h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-xl" style="border-top: 4px solid var(--main-color);">
+          <div class="icon mb-5">
+            <i class="fa-solid fa-shield-halved" style="font-size: 32px; color: var(--main-color);"></i>
+          </div>
+          <h4 class="text-lg font-bold mb-3" style="font-family: 'Outfit', sans-serif; color: #111;">PROACTIVE THREAT DETECTION</h4>
+          <p class="text-gray-600 leading-relaxed text-sm">We move beyond reactive security by continuously monitoring your network and endpoints. Utilizing advanced security integrations and threat intelligence, we identify and neutralize potential cyber threats early.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- End Core-Competencies -->
+
+<!-- Start Case Studies-->
+<section class="case-studies-v2" style="padding: 100px 0; background-color: #ffffff; border-top: 1px solid rgba(0,0,0,0.05);">
+  <div class="auto-container">
+    <div class="sec-title text-center">
+      <h2 class="section-heading">RELEVANT PAST PERFORMANCE</h2>
+    </div>
+
+    <!-- Case Study 1 -->
+    <div class="case-item">
+      <h4>Government Contractor — System Hardening</h4>
+      <ul class="achievements">
+        <li>Applied DISA STIG benchmarks to systems, ensuring robust security configurations.</li>
+        <li>Performed application-level hardening on Google Chrome, Microsoft Edge, Windows Defender Antivirus, and Windows Firewall with advanced security.</li>
+        <li>Enabled FIPS cryptographic modules where technically feasible to enhance data protection.</li>
+        <li>Documented all hardening exceptions with clear justifications for audit and review.</li>
+        <li>Delivered full STIG compliance reports and a detailed list of non-applicable items with rationale.</li>
+        <li>Assisted IT operations and development teams in aligning with industry cybersecurity standards.</li>
+      </ul>
+    </div>
+
+    <!-- Case Study 2 -->
+    <div class="case-item">
+      <h4>Consulting Firm — Risk Assessment and Remediation</h4>
+      <ul class="achievements">
+        <li>Performed a comprehensive risk assessment across infrastructure, identifying critical compliance gaps.</li>
+        <li>Deployed Multi-Factor Authentication (MFA) across cloud services, VPN, and email platforms, significantly reducing unauthorized access risks.</li>
+        <li>Developed and documented a tailored Incident Response Plan (IRP) with escalation paths, playbooks, and tabletop exercises for ransomware and data breach scenarios.</li>
+        <li>Created a Business Continuity Plan (BCP) with defined RTOs/RPOs, integrated with cloud backup and failover strategies to ensure operational resilience.</li>
+        <li>Implemented Endpoint Detection & Response (EDR) across all endpoints, enabling real-time threat detection, behavioral analysis, and automated response.</li>
+        <li>Hardened email systems with advanced threat protection, including anti-phishing, anti-malware, and spoofing prevention, supported by user awareness training.</li>
+        <li>Documented all exceptions and non-applicable controls with clear justifications for audit and compliance review.</li>
+      </ul>
+    </div>
+
+    <!-- Case Study 3 -->
+    <div class="case-item">
+      <h4>IT Services Provider — Vulnerability Assessment and Secure Cloud Configuration</h4>
+      <ul class="achievements">
+        <li>Support Operations during AWS cloud migration and ATC certification.</li>
+        <li>Applied threat intelligence to proactively identify and exploit vulnerabilities across hybrid cloud environments.</li>
+        <li>Conducted daily security analysis of cloud and on-premise infrastructure.</li>
+        <li>Integrated security into DevSecOps pipelines for continuous secure delivery.</li>
+        <li>Managed regulatory custodian artifacts required for security compliance.</li>
+        <li>Assisted IT operations and development teams in aligning with industry cybersecurity standards.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- End Case Studies-->
+
+<!-- Start Certifications -->
+
+<section class="certification-logos">
+  <div class="auto-container">
+<div class="sec-title centered">
+			<div class="sec-title_title">
+				<div class="sec-title_dots">
+					<span></span>
+					<span></span>
+					<span></span>
+				</div>
+				Industry-recognized Certified for Excellence & Trust
+				<div class="sec-title_dots">
+					<span></span>
+					<span></span>
+					<span></span>
+				</div>
+			</div>
+			<h2 class="sec-title_heading">Our certifications reflect our commitment to<br> quality, security, and compliance.</h2>
+		</div>
+
+    <!--<div class="sec-title text-center">
+      <h2 class="section-heading">Our Certifications</h2>
+    </div>-->
+    <div class="flex flex-wrap -mx-3 after:content-[''] after:table after:clear-both">
+      <div class="logo-item lg:w-1/3 px-3 md:w-1/2 px-3 w-full sm:w-full px-3">
+        <img src="assets/images/clients/nmsdc-mbe.jpg" alt="Certification 1">
+      </div>
+      <div class="logo-item lg:w-1/3 px-3 md:w-1/2 px-3 w-full sm:w-full px-3">
+        <img src="assets/images/clients/nawbo-cmwbe.jpg" alt="Certification 2">
+      </div>
+      <div class="logo-item lg:w-1/3 px-3 md:w-1/2 px-3 w-full sm:w-full px-3">
+        <img src="assets/images/clients/uspaacc.jpg" alt="Certification 3">
+      </div>
+      <div class="logo-item lg:w-1/3 px-3 md:w-1/2 px-3 w-full sm:w-full px-3">
+        <img src="assets/images/clients/sbsd.jpg" alt="Certification 4">
+      </div>
+      <div class="logo-item lg:w-1/3 px-3 md:w-1/2 px-3 w-full sm:w-full px-3">
+        <img src="assets/images/clients/ctdot.jpg" alt="Certification 5">
+      </div>
+      <div class="logo-item lg:w-1/3 px-3 md:w-1/2 px-3 w-full sm:w-full px-3">
+        <img src="assets/images/clients/sba-wosb.jpg" alt="Certification 6">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- End Certifications -->
+
+
+
+<!-- Faq One -->
+<section class="faq-one" id="faq">
+	<div class="faq-one_bg" style="background-image:url()"></div>
+	<div class="auto-container">
+		<div class="flex flex-wrap -mx-3 after:content-[''] after:table after:clear-both">
+			<!-- Column -->
+			<div class="faq-one_image-column lg:w-1/2 px-3 md:w-full px-3 w-full sm:w-full px-3">
+				<div class="faq-one_images-outer">
+					<div class="faq-one_image">
+						<img src="assets/images/resource/faq-1.jpg" alt="" />
+					</div>
+					<div class="faq-one_image-two">
+						<img src="assets/images/resource/faq-2.jpg" alt="" />
+					</div>
+				</div>
+			</div>
+			<!-- Column -->
+			<div class="faq-one_carousel-column lg:w-1/2 px-3 md:w-full px-3 w-full sm:w-full px-3">
+				<div class="faq-one_carousel-content">
+					<!-- Sec Title -->
+					<div class="sec-title title-anim">
+						<div class="sec-title_title">
+							Faq's
+							<div class="sec-title_dots">
+								<span></span>
+								<span></span>
+								<span></span>
+							</div>
+						</div>
+						<h2 class="sec-title_heading">Frequently Asked Questions</h2>
+					</div>
+					
+					<!-- Accordion Box -->
+					<ul class="accordion-box">
+											
+						<!-- Block -->
+						<li class="accordion block active-block">
+							<div class="acc-btn active"><div class="icon-outer" style="flex-shrink: 0; align-self: flex-start; margin-top: 4px;"><span class="icon flex items-center justify-center"><img src="assets/images/icons/faq-arrow.svg" alt="Expand" class="w-4 sm:w-5 transition-all duration-300" style="min-width: 16px; max-width: 20px; display: block; object-fit: contain;" /></span></div>What services does AxcelNet offer?</div>
+							<div class="acc-content current">
+								<div class="content">
+									<div class="text">We specialize in advanced cybersecurity solutions, identity and access management (IAM), proactive threat detection, IT infrastructure, and consulting services for both federal and commercial clients.</div>
+								</div>
+							</div>
+						</li>
+									
+						<!-- Block -->
+						<li class="accordion block">
+							<div class="acc-btn"><div class="icon-outer" style="flex-shrink: 0; align-self: flex-start; margin-top: 4px;"><span class="icon flex items-center justify-center"><img src="assets/images/icons/faq-arrow.svg" alt="Expand" class="w-4 sm:w-5 transition-all duration-300" style="min-width: 16px; max-width: 20px; display: block; object-fit: contain;" /></span></div>Who can benefit from AxcelNet's services?</div>
+							<div class="acc-content">
+								<div class="content">
+									<div class="text">Our solutions are designed for government agencies, defense contractors, and organizations seeking scalable, secure, and compliant IT environments.</div>
+								</div>
+							</div>
+						</li>
+						
+						<!-- Block -->
+						<li class="accordion block">
+							<div class="acc-btn"><div class="icon-outer" style="flex-shrink: 0; align-self: flex-start; margin-top: 4px;"><span class="icon flex items-center justify-center"><img src="assets/images/icons/faq-arrow.svg" alt="Expand" class="w-4 sm:w-5 transition-all duration-300" style="min-width: 16px; max-width: 20px; display: block; object-fit: contain;" /></span></div>Are your cybersecurity solutions compliant with federal standards?</div>
+							<div class="acc-content">
+								<div class="content">
+									<div class="text">Yes, we align with federal compliance frameworks such as CMMC, NIST, and FISMA to ensure all our security offerings meet strict governance standards.</div>
+								</div>
+							</div>
+						</li>
+						
+						<!-- Block -->
+						<li class="accordion block">
+							<div class="acc-btn"><div class="icon-outer" style="flex-shrink: 0; align-self: flex-start; margin-top: 4px;"><span class="icon flex items-center justify-center"><img src="assets/images/icons/faq-arrow.svg" alt="Expand" class="w-4 sm:w-5 transition-all duration-300" style="min-width: 16px; max-width: 20px; display: block; object-fit: contain;" /></span></div>Do you offer custom IT solutions?</div>
+							<div class="acc-content">
+								<div class="content">
+									<div class="text">Absolutely. Every project is tailored to meet the specific needs, compliance requirements, and goals of your organization.</div>
+								</div>
+							</div>
+						</li>
+						
+						<!-- Block -->
+						<li class="accordion block">
+							<div class="acc-btn"><div class="icon-outer" style="flex-shrink: 0; align-self: flex-start; margin-top: 4px;"><span class="icon flex items-center justify-center"><img src="assets/images/icons/faq-arrow.svg" alt="Expand" class="w-4 sm:w-5 transition-all duration-300" style="min-width: 16px; max-width: 20px; display: block; object-fit: contain;" /></span></div>How can we get started with AxcelNet?</div>
+							<div class="acc-content">
+								<div class="content">
+									<div class="text">Simply reach out via our contact form or schedule a consultation to discuss your needs with our team of experts.</div>
+								</div>
+							</div>
+						</li>
+						<!-- Block -->
+						<li class="accordion block">
+							<div class="acc-btn"><div class="icon-outer" style="flex-shrink: 0; align-self: flex-start; margin-top: 4px;"><span class="icon flex items-center justify-center"><img src="assets/images/icons/faq-arrow.svg" alt="Expand" class="w-4 sm:w-5 transition-all duration-300" style="min-width: 16px; max-width: 20px; display: block; object-fit: contain;" /></span></div>Where is AxcelNet based?</div>
+							<div class="acc-content">
+								<div class="content">
+									<div class="text">We are headquartered in the United States and serve clients across the country, with a focus on secure, resilience-focused IT transformation.</div>
+								</div>
+							</div>
+						</li>
+
+						
+					</ul>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- End Faq One -->
+
+<p>&nbsp;</p>
+
+<!-- Contact One --->
+<section class="contact-one" id="contact">
+	<div class="contact-one_shadow" style="background-image:url(assets/images/background/pattern-26.png)"></div>
+	<div class="contact-one_vector" style="background-image:url()"></div>
+	<div class="auto-container">
+		<div class="flex flex-wrap -mx-3 after:content-[''] after:table after:clear-both">
+			
+			<!-- Contact One Form Column -->
+			<div class="contact-one_form-column lg:w-5/12 px-3 md:w-full px-3 w-full sm:w-full px-3">
+				<div class="contact-one_form-outer">
+					<div class="contact-one_form-title-box">
+						<h3 class="contact-one_form-title">Contact us</h3>
+						<div class="contact-one_form-text">Reach out to our team for consultations, service inquiries, or partnership opportunities. Whether you're <br>exploring advanced cybersecurity solutions or need tailored IT services, AxcelNet is ready to support your mission.</div>
+					</div>
+					
+					<!-- Default Form -->
+					<div class="default-form">	
+						<form action="contact-form-handler.php" method="post" class="cta">
+							<style>
+							   .contact_nofill {display: none;}
+							</style>
+							
+							<p class="contact_nofill">
+							<label>Leave this field empty: <input type="text" name="name" tabindex="-1" autocomplete="off"></label>
+							</p>
+							<div class="input-group contact_nofill">
+							<label for="message">Message</label><textarea name="hidden-message" id="hiddenMessage" ></textarea>
+							</div>
+							
+							<div class="form-group">
+								<label>Name*</label>
+								<input type="text" name="full-name" id="fullName" placeholder="Your Name" required>
+							</div>
+
+							<div class="form-group">
+								<label>Mobile No*</label>
+								<input type="text" name="phone-number" id="phoneNumber" placeholder="+1 (__) ___" required>
+							</div>
+
+							<div class="form-group">
+								<label>Email address*</label>
+								<input type="email" name="c-email" id="cEmail" placeholder="xyz@domain.com" required>
+							</div>
+							
+							<div class="form-group">
+								<!-- Button Box -->
+								<button type="submit" class="theme-btn btn-style-one" >
+									<span class="btn-wrap">
+										<span class="text-one">Book now</span>
+										<span class="text-two">Book now</span>
+									</span>
+								</button>
+							</div>
+							
+						</form>
+							
+<div id="message-box" style="display: none; padding: 10px; margin: 20px 0; border-radius: 5px;"></div>
+
+<script>
+window.addEventListener("load", function () {
+    const urlParams = new URLSearchParams(window.location.search);
+    const status = urlParams.get("status");
+    const messageBox = document.getElementById("message-box");
+
+    if (status === "success" || status === "error") {
+        const isSuccess = status === "success";
+
+        messageBox.style.display = "block";
+        messageBox.style.backgroundColor = isSuccess ? "#d4edda" : "#f8d7da";
+        messageBox.style.color = isSuccess ? "#155724" : "#721c24";
+        messageBox.style.border = isSuccess ? "1px solid #c3e6cb" : "1px solid #f5c6cb";
+        messageBox.innerHTML = isSuccess
+            ? "✅ Your message has been sent successfully!"
+            : "Ã¢ÂÅ’ There was an error sending your message. Please try again.";
+
+        // Wait a little before scrolling
+        setTimeout(() => {
+            messageBox.scrollIntoView({ behavior: "smooth", block: "center" });
+        }, 300);
+    }
+});
+</script>
+					</div>
+					
+				</div>
+			</div>
+			
+			<!-- Contact One Info Column -->
+			<div class="contact-one_info-column lg:w-7/12 px-3 md:w-full px-3 w-full sm:w-full px-3">
+				<div class="contact-one_info-outer">
+					<!-- Sec Title -->
+					<div class="sec-title light">
+						<div class="sec-title_title">
+							Contact Us
+							<div class="sec-title_dots">
+								<span></span>
+								<span></span>
+								<span></span>
+							</div>
+						</div>
+						<h2 class="sec-title_heading">Let's Work <br> Together</h2>
+					</div>
+					
+					<ul class="contact-one_info">
+						<li>
+							<span class="icon" style="display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="assets/images/icons/send.svg" alt="" style="width: 24px; height: 24px; object-fit: contain;" /></span>
+							<strong>Mail Address:</strong>
+							<a href="mailto:info@AxcelNet.com">info@AxcelNet.com</a><br>
+							
+						</li>
+						<li>
+							<span class="icon" style="display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="assets/images/icons/phone.svg" alt="" style="width: 24px; height: 24px; object-fit: contain;" /></span>
+							<strong>Phone No:</strong>
+							<a href="tel:(470) 291-0101">470-219-1339</a>
+						</li>
+						<li>
+							<span class="icon" style="display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="assets/images/icons/map.svg" alt="" style="width: 24px; height: 24px; object-fit: contain;" /></span>
+							<strong>Location</strong>
+							Atlanta, GA.
+						</li>
+					</ul>
+					
+				</div>
+			</div>
+			
+		</div>
+		
+		<div class="contact-one_side-image">
+			<img src="assets/images/resource/contact.png" alt="" />
+		</div>
+		
+	</div>
+</section>
+<!-- End Contact One --->
+
+
+
+
+	<!-- CTA One -->
+	<section class="cta-one">
+		<div class="auto-container">
+			<div class="inner-container flex justify-between items-center flex-wrap">
+				<div class="cta-one_content">
+					<div class="cta-one_title">Request a Consultation Now</div>
+					<h3 class="cta-one_heading">For a secure, scalable IT solutions tailored to your needs.</h3>
+				</div>
+				<div class="cta-one_btn">
+					<div class="news-three_button">
+						<a href="#contact" class="theme-btn btn-style-one">
+							<span class="btn-wrap">
+								<span class="text-one">get a Quote</span>
+								<span class="text-two">get a Quote</span>
+							</span>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- End CTA One -->
+
+	<!-- Main Footer -->
+	<footer class="footer-style_three">
+		<div class="footer-style_three-bg"></div>
+		<div class="footer-style_three-bg_image" style="background-image: url( assets/images/background/footer-threebg.png)"></div>
+		<div class="auto-container">
+			<!-- Widgets Section -->
+			<div class="widgets-section">
+				<div class="flex flex-wrap -mx-3 after:content-[''] after:table after:clear-both">
+
+					<!-- Big Column -->
+					<div class="big-column lg:w-1/2 px-3 md:w-full px-3 w-full sm:w-full px-3">
+						<div class="flex flex-wrap -mx-3 after:content-[''] after:table after:clear-both">
+
+							<!-- Footer Column -->
+							<div class="footer-three_column lg:w-1/2 px-3 md:w-1/2 px-3 w-full sm:w-full px-3">
+								<div class="footer-three_widget logo-widget">
+									<div class="footer-three_logo"><a href="index.html"><img style="    max-width: 140px;" src="assets/images/footer-logo-three.svg" alt="" title=""></a></div>
+									<div class="footer-three_text">AxcelNet is a technology solutions provider specializing in advanced cybersecurity services, identity and access management, and IT infrastructure. We empower federal and commercial clients with scalable, compliant, and mission-driven technology solutions.</div>
+									<div class="footer-three_location-title">Location</div>
+									<div class="footer-three_location-text">Atlanta, GA.</div>
+								</div>
+							</div>
+
+							<!-- Footer Column -->
+							<div class="footer-three_column lg:w-1/2 px-3 md:w-1/2 px-3 w-full sm:w-full px-3">
+								<div class="footer-three_widget gallery-widget">
+									<h3 class="footer-three_title">Gallery</h3>
+									<div class="gallery-outer flex flex-wrap after:content-[''] after:table after:clear-both">
+										<!-- instagram Block One -->
+										<div class="instagram-block_one">
+											<div class="instagram-block_one-inner">
+												<div class="instagram-block_one-image">
+													<img src="assets/images/gallery/instagram-1.jpg" alt="" />
+													<div class="instagram-block_one-overlay">
+														<a href="assets/images/gallery/instagram-1.jpg" class="lightbox-image instagram-block_one-icon">
+															<i class=""><img src="assets/images/gallery/instagram.svg" alt="" /></i>
+														</a>
+													</div>
+												</div>
+											</div>
+										</div>
+										<!-- instagram Block One -->
+										<div class="instagram-block_one">
+											<div class="instagram-block_one-inner">
+												<div class="instagram-block_one-image">
+													<img src="assets/images/gallery/instagram-2.jpg" alt="" />
+													<div class="instagram-block_one-overlay">
+														<a href="assets/images/gallery/instagram-2.jpg" class="lightbox-image instagram-block_one-icon">
+															<i class=""><img src="assets/images/gallery/instagram.svg" alt="" /></i>
+														</a>
+													</div>
+												</div>
+											</div>
+										</div>
+										<!-- instagram Block One -->
+										<div class="instagram-block_one">
+											<div class="instagram-block_one-inner">
+												<div class="instagram-block_one-image">
+													<img src="assets/images/gallery/instagram-3.jpg" alt="" />
+													<div class="instagram-block_one-overlay">
+														<a href="assets/images/gallery/instagram-3.jpg" class="lightbox-image instagram-block_one-icon">
+															<i class=""><img src="assets/images/gallery/instagram.svg" alt="" /></i>
+														</a>
+													</div>
+												</div>
+											</div>
+										</div>
+										<!-- instagram Block One -->
+										<div class="instagram-block_one">
+											<div class="instagram-block_one-inner">
+												<div class="instagram-block_one-image">
+													<img src="assets/images/gallery/instagram-4.jpg" alt="" />
+													<div class="instagram-block_one-overlay">
+														<a href="assets/images/gallery/instagram-4.jpg" class="lightbox-image instagram-block_one-icon">
+															<i class=""><img src="assets/images/gallery/instagram.svg" alt="" /></i>
+														</a>
+													</div>
+												</div>
+											</div>
+										</div>
+										<!-- instagram Block One -->
+										<div class="instagram-block_one">
+											<div class="instagram-block_one-inner">
+												<div class="instagram-block_one-image">
+													<img src="assets/images/gallery/instagram-5.jpg" alt="" />
+													<div class="instagram-block_one-overlay">
+														<a href="assets/images/gallery/instagram-5.jpg" class="lightbox-image instagram-block_one-icon">
+															<i class=""><img src="assets/images/gallery/instagram.svg" alt="" /></i>
+														</a>
+													</div>
+												</div>
+											</div>
+										</div>
+										<!-- instagram Block One -->
+										<div class="instagram-block_one">
+											<div class="instagram-block_one-inner">
+												<div class="instagram-block_one-image">
+													<img src="assets/images/gallery/instagram-6.jpg" alt="" />
+													<div class="instagram-block_one-overlay">
+														<a href="assets/images/gallery/instagram-6.jpg" class="lightbox-image instagram-block_one-icon">
+															<i class=""><img src="assets/images/gallery/instagram.svg" alt="" /></i>
+														</a>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+									
+									<div class="footer-three_location-title">Open Hours:</div>
+									<div class="footer-three_location-text">Mon - Sat: 8 am - 5 pm,   Sunday: CLOSED</div>
+									
+								</div>
+							</div>
+
+						</div>
+					</div>
+
+					<!-- Big Column -->
+					<div class="big-column lg:w-1/2 px-3 md:w-full px-3 w-full sm:w-full px-3">
+						<div class="flex flex-wrap -mx-3 after:content-[''] after:table after:clear-both">
+
+							<!-- Footer Column -->
+							<div class="footer-three_column lg:w-1/2 px-3 md:w-1/2 px-3 w-full sm:w-full px-3">
+								<div class="footer-three_widget links-widget">
+									<h3 class="footer-three_title">Company</h3>
+									<ul class="footer-three_list">
+										<li><a href="index.html">Home</a></li>
+										<li><a href="#about">About Us</a></li>
+										<li><a href="#services">Services</a></li>
+										<li><a href="#process">Our Process</a></li>
+										<li><a href="#faq">FAQ</a></li>
+										<li><a href="#certifications">Certifications</a></li>
+										<li><a href="#contact">Conatct</a></li>
+									</ul>
+								</div>
+							</div>
+
+							<!-- Footer Column -->
+							<div class="footer-three_column lg:w-1/2 px-3 md:w-1/2 px-3 w-full sm:w-full px-3">
+								<div class="footer-three_widget appointment-widget">
+									<h3 class="footer-three_appointment-title">Stay Ahead with AxcelNet</h3>
+									<div class="footer-three_appointment-subtitle">Get the latest insights, updates, and tech trends.</div>
+									<div class="footer-three_appointment-text">Subscribe to our newsletter and receive expert insights on cybersecurity, IT innovations, and industry updates.</div>
+									<div class="newsletter-box">
+										<form method="post" action="#">
+											<div class="form-group">
+												<input type="email" name="search-field" value="" placeholder="Enter Your Email" required>
+												<button type="submit" class="theme-btn fa-solid fa-paper-plane fa-fw"></button>
+											</div>
+										</form>
+									</div>
+									<!-- Social Box -->
+									<div class="footer-three_socials">
+										<a href="https://facebook.com/"><i class="fa-brands fa-facebook-f"></i></a>
+										<a href="https://twitter.com/"><i class="fa-brands fa-twitter"></i></a>
+										<a href="https://youtube.com/"><i class="fa-brands fa-youtube"></i></a>
+										<a href="https://instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+									</div>
+								</div>
+							</div>
+
+						</div>
+					</div>
+
+				</div>
+			</div>
+
+			<div class="footer-three_bottom">
+				<!-- Copyright -->
+				<div class="footer-three_copyright">AxcelNet &copy; 2025. All Rights Reserved.</div>
+			</div>
+
+		</div>
+	</footer>
+	<!-- End Main Footer -->
+	
+	
+
+	
+</div>
+<!-- End PageWrapper -->
+
+<div class="progress-wrap">
+	<svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+		<path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"/>
+	</svg>
+</div>
+
+<script src="assets/js/jquery.js"></script>
+<script src="assets/js/appear.js"></script>
+<script src="assets/js/parallax.min.js"></script>
+<script src="assets/js/tilt.jquery.min.js"></script>
+<script src="assets/js/jquery.paroller.min.js"></script>
+<script src="assets/js/wow.js"></script>
+<script src="assets/js/swiper.min.js"></script>
+<script src="assets/js/backtotop.js"></script>
+<script src="assets/js/odometer.js"></script>
+<script src="assets/js/pagenav.js"></script>
+<script src="assets/js/parallax-scroll.js"></script>
+
+<script src="assets/js/gsap.min.js"></script>
+<script src="assets/js/SplitText.min.js"></script>
+<script src="assets/js/ScrollTrigger.min.js"></script>
+<script src="assets/js/ScrollToPlugin.min.js"></script>
+<script src="assets/js/ScrollSmoother.min.js"></script>
+
+<script src="assets/js/typeit.js"></script>
+<script src="assets/js/jquery.marquee.min.js"></script>
+<script src="assets/js/magnific-popup.min.js"></script>
+<script src="assets/js/nav-tool.js"></script>
+<script src="assets/js/jquery-ui.js"></script>
+<script src="assets/js/element-in-view.js"></script>
+<script src="assets/js/color-settings.js"></script>
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
+
+
