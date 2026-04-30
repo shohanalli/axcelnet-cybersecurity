@@ -588,7 +588,7 @@ img{
     font-size: 15px;
 	overflow: hidden;
 	text-align:center;
-	padding:20px 48px;
+	padding:20px 20px;
 	border-radius:50px;
 	display:inline-block;
     color: var(--black-color);

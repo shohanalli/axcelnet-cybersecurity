@@ -14,22 +14,22 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $phone = htmlspecialchars($_POST['phone-number']);
 
     // Set recipient email
-    $to = "info@axcelnet.com"; 
+    $to = "umutaqi@axcelnet.com";
     $subject = "Inquiry from AxcelNet Contact Form";
-    
+
     // Email content
     $email_content = "
-An inquiry form was submitted on AxcelNet Website, following details were specified.\n
-Name: $name\n
-Email: $email\n
-Phone: $phone\n
+    An inquiry form was submitted on AxcelNet Website, following details were specified.\n
+    Name: $name\n
+    Email: $email\n
+    Phone: $phone\n
     ";
 
     // Email headers
     $headers = "From: $email\r\nReply-To: $email";
-        
+
     // Email headers with Reply-To
-    $headers = "From: AxcelNet Website <info@axcelnet.com>\r\n";
+    $headers = "From: AxcelNet Website <umutaqi@axcelnet.com>\r\n";
     $headers .= "Reply-To: $email\r\n"; // Allows the recipient to reply directly to the sender's email
     $headers .= "Content-Type: text/plain; charset=UTF-8\r\n";
 
@@ -46,4 +46,3 @@ Phone: $phone\n
     header("Location: index.html"); // Redirect if accessed directly
     exit();
 }
-?>
